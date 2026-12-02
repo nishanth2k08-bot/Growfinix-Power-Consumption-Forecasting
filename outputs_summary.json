@@ -1,0 +1,40 @@
+{
+  "task": "Task 5: Energy - Power Consumption Forecasting",
+  "date_range": [
+    "2021-01-01",
+    "2025-12-31"
+  ],
+  "total_days": 1826,
+  "adf_raw_pvalue": 0.0028,
+  "adf_diff_pvalue": 1e-06,
+  "validation_metrics": [
+    {
+      "model": "Seasonal Naive Baseline",
+      "mae": 2253.4,
+      "rmse": 2559.85,
+      "mape_pct": 6.9
+    },
+    {
+      "model": "SARIMA (2,1,1)x(1,1,1,7)",
+      "mae": 2330.43,
+      "rmse": 2657.51,
+      "mape_pct": 7.15
+    },
+    {
+      "model": "Holt-Winters ETS",
+      "mae": 1062.97,
+      "rmse": 1289.72,
+      "mape_pct": 3.25
+    }
+  ],
+  "selected_model": "Holt-Winters ETS",
+  "test_metrics_30d": {
+    "model": "Holt-Winters ETS (Test)",
+    "mae": 1520.35,
+    "rmse": 1762.48,
+    "mape_pct": 4.54
+  },
+  "upcoming_month_mean_mw": 34326.27,
+  "upcoming_month_peak_mw": 35859.74,
+  "upcoming_month_min_mw": 30545.25
+}
